@@ -44,7 +44,7 @@ class _SplashPageState extends State<SplashPage> {
             ),
             const SizedBox(height: 8),
             const Text(
-              'Catat dan pantau hafalan harianmu',
+              'Menjaga Hafalan, Mendekat Pada Al-quran',
               style: TextStyle(color: Colors.white70, fontSize: 16),
             ),
             const SizedBox(height: 40),
